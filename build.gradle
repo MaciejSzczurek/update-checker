@@ -33,7 +33,7 @@ bootJar {
 }
 
 downloadChromeDriver {
-    version = '156.0.8078.80'
+    version = '157.0.8103.78'
 }
 
 javafx {
